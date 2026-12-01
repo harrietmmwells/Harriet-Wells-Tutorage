@@ -125,14 +125,13 @@ document.getElementById('enquiry-form').addEventListener('submit', function(even
       '&body=' + encodeURIComponent(emailBody);
 
     window.location.href = mailtoURL;
-  } else {
-    const gmailURL = 'https://mail.google.com/mail/?view=cm&fs=1' +
-      '&to=harrietwellstutorage@gmail.com' +
-      '&su=' + encodeURIComponent(emailSubject) +
+ } else {
+    const mailtoURL = 'mailto:harrietwellstutorage@gmail.com' +
+      '?subject=' + encodeURIComponent(emailSubject) +
       '&body=' + encodeURIComponent(emailBody);
 
-    window.open(gmailURL, '_blank');
-  }
+    window.location.href = mailtoURL;
+}
 });
 </script>
 
