@@ -94,6 +94,7 @@
 </footer>
 
 
+
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -116,14 +117,25 @@ document.getElementById('enquiry-form').addEventListener('submit', function(even
     'Message:\n' + (message || 'No additional message provided.') +
     '\n\nThank you!';
 
-  const gmailURL = 'https://mail.google.com/mail/?view=cm&fs=1' +
-    '&to=harrietwellstutorage@gmail.com' +
-    '&su=' + encodeURIComponent(emailSubject) +
-    '&body=' + encodeURIComponent(emailBody);
+  const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
 
-  window.open(gmailURL, '_blank');
+  if (isMobile) {
+    const mailtoURL = 'mailto:harrietwellstutorage@gmail.com' +
+      '?subject=' + encodeURIComponent(emailSubject) +
+      '&body=' + encodeURIComponent(emailBody);
+
+    window.location.href = mailtoURL;
+  } else {
+    const gmailURL = 'https://mail.google.com/mail/?view=cm&fs=1' +
+      '&to=harrietwellstutorage@gmail.com' +
+      '&su=' + encodeURIComponent(emailSubject) +
+      '&body=' + encodeURIComponent(emailBody);
+
+    window.open(gmailURL, '_blank');
+  }
 });
 </script>
+
 
 
 </body>
