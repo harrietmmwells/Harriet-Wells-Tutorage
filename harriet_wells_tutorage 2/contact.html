@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Harriet Wells Tutorage</title><meta name="description" content="Personalised online International Baccalaureate tutoring with Harriet Wells.">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html">HARRIET WELLS<small>T U T O R A G E</small></a>
+    <button class="menu" aria-label="Open navigation" onclick="document.querySelector('nav').classList.toggle('open')">MENU +</button>
+    <nav>
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="container"><section class="page-intro"><div class="eyebrow">CONTACT / ENQUIRIES</div><h1>Let's begin<br>a conversation.</h1><p class="lead">For tutoring enquiries, resource questions or to discuss whether a session would be a good fit, please get in touch.</p></section>
+<section class="section"><div class="contact-grid">
+  <div><div class="eyebrow">TUTORING DETAILS</div><h2>Personalised.<br>One-on-one.</h2><p class="muted">All tutoring takes place online.</p><p><strong>Rate</strong><br>Begins at NZ$40 per hour</p><p><strong>Email</strong><br><span class="muted">harrietmmwells12@gmail.com</span></p><p><strong>Location</strong><br>New Zealand · Online sessions</p></div>
+  <div><form action="mailto:harrietmmwells12@gmail.com" method="post" enctype="text/plain">
+    <div><label for="name">Your name</label><input id="name" name="Name" required placeholder="Name"></div>
+    <div><label for="email">Email address</label><input id="email" type="email" name="Email" required placeholder="Email"></div>
+    <div><label for="subject">Subject of interest</label><select id="subject" name="Subject"><option>History</option><option>English Literature</option><option>Psychology</option><option>Theory of Knowledge</option><option>French</option><option>Academic resources</option><option>Other</option></select></div>
+    <div><label for="message">A little about what you're looking for</label><textarea id="message" name="Message" placeholder="Tell me about the subject, year level and what you'd like help with."></textarea></div>
+    <button class="button primary" type="submit">Prepare enquiry ↗</button>
+  </form></div>
+</div></section></div>
+</main>
+<footer><div class="container footer-inner">
+  <a class="brand" href="index.html">HARRIET WELLS<small>T U T O R A G E</small></a>
+  <p>PRIVATE IB TUTORING · ONLINE · BEGINS AT NZ$40 / HOUR</p>
+  <p>© <span id="year"></span> HARRIET WELLS</p>
+</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
